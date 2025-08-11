@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Minecraft Server Website</title>
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    if (!localStorage.getItem("loggedIn")) {
+      window.location.href = "index.html";
+    } else {
+      window.onload = () => {
+        document.getElementById("user-name").textContent = localStorage.getItem("loggedIn");
+      };
+    }
+  </script>
+</head>
+<body class="main-page">
+
+  <header>
+    <h1>My Minecraft Server</h1>
+    <p class="ip">Server IP: <strong>play.mymcserver.net</strong></p>
+    <p>Welcome, <span id="user-name"></span>!</p>
+  </header>
+
+  <nav>
+    <a href="#faq">FAQ</a>
+    <a href="#staff">Staff Team</a>
+    <a href="#rules">Rules</a>
+    <a href="#leaderboard">Leaderboard</a>
+  </nav>
+
+  <section id="faq">
+    <h2>❓ FAQ</h2>
+    <ul>
+      <li><strong>Q:</strong> How do I join the server?<br /><strong>A:</strong> Open Minecraft, go to Multiplayer, and enter the IP.</li>
+      <li><strong>Q:</strong> Is it cracked?<br /><strong>A:</strong> No, it's a premium server.</li>
+      <li><strong>Q:</strong> What version?<br /><strong>A:</strong> 1.20.1</li>
+    </ul>
+  </section>
+
+  <section id="staff">
+    <h2>👥 Staff Team</h2>
+    <ul>
+      <li><strong>Owner:</strong> Steve</li>
+      <li><strong>Admin:</strong> Alex</li>
+      <li><strong>Moderator:</strong> Herobrine</li>
+    </ul>
+  </section>
+
+  <section id="rules">
+    <h2>🧾 Rules</h2>
+    <ol>
+      <li>No hacking or cheating.</li>
+      <li>Respect all players and staff.</li>
+      <li>No spamming or advertising.</li>
+      <li>Griefing is not allowed.</li>
+    </ol>
+  </section>
+
+  <section id="leaderboard">
+    <h2>🏆 Leaderboard</h2>
+    <ol>
+      <li>Player1 – 2500 Points</li>
+      <li>Player2 – 2100 Points</li>
+      <li>Player3 – 1900 Points</li>
+    </ol>
+  </section>
+
+  <button class="logout-btn" onclick="logout()">Logout</button>
+
+  <script>
+    function logout() {
+      localStorage.removeItem("loggedIn");
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>
+
+</html>

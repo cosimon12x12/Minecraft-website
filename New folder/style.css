@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+}
+
+.login-page {
+  background: url('images/background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box {
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  width: 300px;
+}
+
+.login-box input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+.login-box button {
+  padding: 10px 20px;
+  background-color: #00ff99;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1em;
+}
+
+.main-page {
+  background-color: #1e1e1e;
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+
+header {
+  background-color: #2b2b2b;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+  color: #00ff99;
+}
+
+header .ip {
+  margin-top: 10px;
+  font-size: 1.2em;
+}
+
+nav {
+  background-color: #333;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: #00ff99;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 20px;
+  border-bottom: 1px solid #444;
+  max-width: 800px;
+  margin: auto;
+}
+
+h2 {
+  color: #00ff99;
+}
+
+ul,
+ol {
+  margin-left: 20px;
+}
+
+.logout-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 30px;
+  background-color: #ff4444;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1em;
+}
+
+.logout-btn:hover {
+  background-color: #ff2222;
+}
